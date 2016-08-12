@@ -1,13 +1,13 @@
-Level 6 - Organization - "To build the house as quickly and efficiently as possible, here is how we managed the project."
+6. Organization - "To build the house as quickly and efficiently as possible, here is how we managed the project."
 
-Level 5 - Applications - "This is the finished house built to the customer's specifications."
+5. Applications - "This is the finished house built to the customer's specifications."
 
-Level 4 - Patterns- "These are some common floor plans that make the house comfortable to live in and easy to maintain."
+4. Patterns- "These are some common floor plans that make the house comfortable to live in and easy to maintain."
 
-Level 3 - Frameworks - "Here is a basic modular design for a house that is structurally sound."
+3. Frameworks - "Here is a basic modular design for a house that is structurally sound."
 
-Level 2 - Standards- "Structures should be built using the metric system. Bricks should be 0.05 m x 0.2 m x 0.05 m."
+2. Standards- "Structures should be built using the metric system. Bricks should be 0.05 m x 0.2 m x 0.05 m."
 
-Level 1 - Paradigms - "Bricks are best used for building exterior walls due to their innate physical and visual properties."
+1. Paradigms - "Bricks are best used for building exterior walls due to their innate physical and visual properties."
 
-**Level 0 - Machines - "We have bricks, cement, steel, and nails to work with."**
+0. **Machines - "We have bricks, cement, steel, and nails to work with."**
