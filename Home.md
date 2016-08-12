@@ -10,4 +10,4 @@ Level 2 - Standards- "Structures should be built using the metric system. Bricks
 
 Level 1 - Paradigms - "Bricks are best used for building exterior walls due to their innate physical and visual properties."
 
-Level 0 - Machines - "We have bricks, cement, steel, and nails to work with."
+**Level 0 - Machines - "We have bricks, cement, steel, and nails to work with."**
