@@ -1,13 +1,13 @@
-6. Organization - "To build it as efficiently as possible, this is how we managed the project."
+6. Organization - "How these types of projects can be managed in the best ways possible."
 
-Applications - "This is the finished house built to the customer's specifications."
+5. Applications - "The finished house built to the customer's specifications."
 
-Patterns- "These are some common floor plans that make the house comfortable to live in and easy to maintain."
+4. Patterns- "Floor plans that make the house comfortable to live in and easy to maintain."
 
-Frameworks - "Here is a basic modular design for a house that is structurally sound."
+3. Frameworks - "A basic modular design for a house that is structurally sound."
 
-Standards- "Structures should be built using the metric system. Bricks should be 0.05 m x 0.2 m x 0.05 m."
+2. Standards- "Using the metric system, bricks should all be 0.05 m x 0.2 m x 0.05 m."
 
-Paradigms - "Bricks are best used for building exterior walls due to their innate physical and visual properties."
+1. Paradigms - "Bricks are best used when stacked tightly for building exterior walls."
 
-**Machines - "We have bricks, cement, steel, and nails to work with."**
+0. **Machines - "Bricks, wooden boards, cement, and steel are available to work with."**
