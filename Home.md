@@ -1,4 +1,4 @@
-Organization - "To build the house as quickly and efficiently as possible, here is how we managed the project."
+6. Organization - "To build it as efficiently as possible, this is how we managed the project."
 
 Applications - "This is the finished house built to the customer's specifications."
 
